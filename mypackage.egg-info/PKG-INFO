@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: mypackage
+Version: 0.1.0
+Summary: EDSA example Python package
+Home-page: https://github.com/yourusername/mypackage
+Author: Your Name
+Author-email: your.email@example.com
+License: MIT
+Requires-Dist: numpy
